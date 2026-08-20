@@ -1,0 +1,25 @@
+{
+  "name": "voice-health-screener-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^2.17.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "multer": "^2.2.0",
+    "openai": "^7.5.0",
+    "socket.io": "^4.8.3",
+    "ws": "^8.21.3"
+  },
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {}
+}
